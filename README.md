@@ -8,7 +8,7 @@
   <p align="center">
     <img src="https://img.shields.io/badge/Degree-B.Tech%20in%20Computer%20Science-4C1D95?style=flat-square&logo=academia&logoColor=white" alt="Academic Degree" />
     <img src="https://img.shields.io/badge/Institution-JNTUK%20University-6D28D9?style=flat-square&logo=google-scholar&logoColor=white" alt="Institution" />
-    <img src="https://img.shields.io/badge/Experience-3%2B%20Years%20Enterprise%20AI-5B21B6?style=flat-square&logo=visual-studio-code&logoColor=white" alt="Experience" />
+    <img src="https://img.shields.io/badge/Experience-3.5%2B%20Years%20Enterprise%20AI-5B21B6?style=flat-square&logo=visual-studio-code&logoColor=white" alt="Experience" />
     <img src="https://img.shields.io/badge/Location-India-4C1D95?style=flat-square&logo=google-maps&logoColor=white" alt="Location" />
   </p>
 
@@ -225,6 +225,7 @@
 | :--- | :--- |
 | 🎖️ **LangChain Academy — Introduction to LangChain (Python)** | **Issued:** 2026-07-21 · **Valid Thru:** 2028-07-20 · **ID:** `ctddbhm9sf` |
 | 🏆 **LangChain Academy — Introduction to LangGraph (Python)** | **Issued:** 2026-07-31 · **Valid Thru:** 2028-07-30 · **ID:** `9ucdiusaz6` |
+| ⚡ **Certified in Model Context Protocol (MCP) — Anthropic** | Standardized client-server tool calling, dynamic context management, and secure enterprise AI data connectivity |
 | 🥇 **Databricks Certified Generative AI Engineer** | Validated expertise in foundational LLM architectures, fine-tuning, and GenAI production systems |
 | 🛡️ **Enterprise AI Production Deployment** | Deployed multi-agent decision systems across regulated financial & health insurance domains |
 | 📜 **500+ Algorithmic Problems Solved** | Strong analytical problem-solving foundation across competitive coding and systems engineering |
@@ -241,12 +242,14 @@
 <p align="center">
   <img src="https://img.shields.io/badge/LangChain%20Academy-Introduction%20to%20LangChain%20(Python)-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=00F0FF" alt="LangChain Academy Certificate" />
   <img src="https://img.shields.io/badge/LangChain%20Academy-Introduction%20to%20LangGraph%20(Python)-1E1B4B?style=for-the-badge&logo=diagram-next&logoColor=A78BFA" alt="LangGraph Academy Certificate" />
+  <img src="https://img.shields.io/badge/Anthropic-Model%20Context%20Protocol%20(MCP)%20Certified-04060A?style=for-the-badge&logo=anthropic&logoColor=00A3FF&labelColor=FF2E93" alt="Anthropic MCP Certified" />
 </p>
 
 | Certification | Issuing Organization | Issue Date | Expiration Date | Credential ID |
 | :--- | :--- | :--- | :--- | :--- |
 | **Foundation: Introduction to LangChain - Python** | **LangChain Academy** | `2026-07-21` | `2028-07-20` | `ctddbhm9sf` |
 | **Foundation: Introduction to LangGraph - Python** | **LangChain Academy** | `2026-07-31` | `2028-07-30` | `9ucdiusaz6` |
+| **Model Context Protocol (MCP)** | **Anthropic** | `—` | `—` | `Certified` |
 
 <br>
 
